@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boutique — LUMA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="promo-bar">
+    <div class="promo-piste">
+      <span class="promo-item">
+        <span class="promo-img"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=300&auto=format&fit=crop" alt=""></span>
+        <span class="promo-texte">
+          <strong>-15% Collection Homme</strong>
+          <small>Code HOMME15</small>
+        </span>
+      </span>
+      <span class="promo-item">
+        <span class="promo-img"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=300&auto=format&fit=crop" alt=""></span>
+        <span class="promo-texte">
+          <strong>Livraison gratuite</strong>
+          <small>Dès 50 000 FCFA à Dakar</small>
+        </span>
+      </span>
+      <span class="promo-item">
+        <span class="promo-img"><img src="https://images.unsplash.com/photo-1615829184331-77e89ec9c7c6?q=80&w=300&auto=format&fit=crop" alt=""></span>
+        <span class="promo-texte">
+          <strong>-20% Nuit de Dakar</strong>
+          <small>Code NUIT20 — cette semaine</small>
+        </span>
+      </span>
+      <span class="promo-item">
+        <span class="promo-img"><img src="https://images.unsplash.com/photo-1610461888750-10bfc601d47f?q=80&w=300&auto=format&fit=crop" alt=""></span>
+        <span class="promo-texte">
+          <strong>Paiement flexible</strong>
+          <small>À la livraison, Wave ou Orange Money</small>
+        </span>
+      </span>
+      <div class="promo-dots"></div>
+    </div>
+  </div>
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <img src="https://api.iconify.design/mdi:spray-bottle.svg?color=%2317140F" alt="">
+      LUMA<span>.</span>
+    </a>
+    <nav class="nav-liens">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html" class="actif">Boutique</a>
+      <a href="boutique.html">Nouveautés</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="recherche-wrap">
+        <button class="icone-recherche" aria-label="Rechercher un parfum">
+          <img src="https://api.iconify.design/mdi:magnify.svg?color=%2317140F" alt="">
+        </button>
+        <div class="recherche-panneau">
+          <div class="recherche-champ">
+            <img src="https://api.iconify.design/mdi:magnify.svg?color=%238B8680" alt="">
+            <input type="text" class="recherche-input" placeholder="Que voulez-vous commander ?" autocomplete="off">
+          </div>
+          <div class="recherche-resultats"></div>
+        </div>
+      </div>
+      <a href="boutique.html" class="icone-panier" aria-label="Panier">
+        <img src="https://api.iconify.design/mdi:shopping-outline.svg?color=%2317140F" alt="">
+        <span class="compteur-panier">0</span>
+      </a>
+      <button class="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Accueil</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<div class="page-entete">
+  <!-- Remplace cette image par ta propre photo pour changer l'arrière-plan -->
+  <img class="page-entete-fond" src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1600&auto=format&fit=crop" alt="">
+  <div class="eyebrow" style="justify-content:center;">Collection Complète</div>
+  <h1 class="section-title">La Boutique LUMA</h1>
+</div>
+
+<section class="produits-section">
+  <div class="container">
+    <div class="recherche-boutique-wrap">
+      <img src="https://api.iconify.design/mdi:magnify.svg?color=%238B8680" alt="">
+      <input type="text" id="recherche-boutique" placeholder="Rechercher un parfum, une marque, une famille olfactive..." autocomplete="off">
+    </div>
+    <div class="filtres">
+      <button class="filtre-btn actif" data-categorie="Tous">Tous</button>
+      <button class="filtre-btn" data-categorie="Homme">Homme</button>
+      <button class="filtre-btn" data-categorie="Femme">Femme</button>
+      <button class="filtre-btn" data-categorie="Mixte">Mixte</button>
+    </div>
+    <div class="grille-produits grille-boutique-taille" id="grille-boutique"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grille">
+      <div class="footer-col">
+        <div class="footer-logo">LUMA</div>
+        <p style="color:var(--gris); font-size:14px; max-width:280px;">Parfums, beauté &amp; lifestyle — une maison de prestige basée à Dakar, Sénégal.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Boutique</h4>
+        <ul>
+          <li><a href="boutique.html">Tous les parfums</a></li>
+          <li><a href="boutique.html">Homme</a></li>
+          <li><a href="boutique.html">Femme</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Aide</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Livraison</a></li>
+          <li><a href="contact.html">Retours</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Livraison &amp; Paiement</h4>
+        <ul>
+          <li>Livraison rapide à Dakar &amp; Régions</li>
+          <li>Paiement à la Livraison</li>
+          <li>Wave / Orange Money</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 LUMA. Tous droits réservés.</span>
+      <span>Dakar, Sénégal</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/221000000000" target="_blank" class="whatsapp-badge">
+  <span class="whatsapp-icone">✆</span>
+  <span class="whatsapp-texte"><strong>WhatsApp</strong>Discutez avec un conseiller</span>
+</a>
+
+<nav class="bottom-nav">
+  <a href="index.html">
+    <img src="https://api.iconify.design/mdi:home-outline.svg?color=%238B8680" alt="">
+    Accueil
+  </a>
+  <a href="boutique.html" class="actif">
+    <img src="https://api.iconify.design/mdi:heart-outline.svg?color=%2317140F" alt="">
+    Favoris
+  </a>
+  <a href="boutique.html">
+    <img src="https://api.iconify.design/mdi:shopping-outline.svg?color=%238B8680" alt="">
+    Panier
+  </a>
+  <a href="contact.html">
+    <img src="https://api.iconify.design/mdi:account-outline.svg?color=%238B8680" alt="">
+    Compte
+  </a>
+</nav>
+
+<div class="toast"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="../pages/products.js"></script>
+<script src="../pages/script.js"></script>
+</body>
+</html>

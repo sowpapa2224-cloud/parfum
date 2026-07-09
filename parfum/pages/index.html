@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMA — Parfums • Beauté • Lifestyle</title>
+<meta name="description" content="LUMA, maison de parfums et beauté basée à Dakar. Découvrez nos fragrances de prestige.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/style.css">
+<img src="../images/MUSAM.jpg" alt="Parfum Musamam">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="promo-bar">
+    <div class="promo-piste">
+      <span class="promo-item">
+        <span class="promo-img"><img src="../pages/IMAGES/v.jpg" alt="Musamam"></span>
+        <span class="promo-texte">
+          <strong>-15% Collection Homme</strong>
+          <small>Code HOMME15</small>
+        </span>
+      </span>
+      <span class="promo-item">
+        <span class="promo-img"><img src="../pages/IMAGES/ingredients.jpg" alt=""></span>
+        <span class="promo-texte">
+          <strong>Livraison gratuite</strong>
+          <small>Dès 50 000 FCFA à Dakar</small>
+        </span>
+      </span>
+      <span class="promo-item">
+        <span class="promo-img"><img src="../pages/IMAGES/annoce.jpg" alt=""></span>
+        <span class="promo-texte">
+          <strong>Liquid Brun</strong>
+          <small> cette semaine</small>
+        </span>
+      </span>
+      <span class="promo-item">
+        <span class="promo-img"><img src="../pages/IMAGES/anoce2.jpg" alt=""></span>
+        <span class="promo-texte">
+          <strong>Paiement flexible</strong>
+          <small>À la livraison, Wave ou Orange Money</small>
+        </span>
+      </span>
+      <div class="promo-dots"></div>
+    </div>
+  </div>
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <img src="https://api.iconify.design/mdi:spray-bottle.svg?color=%2317140F" alt="">
+      LUMA<span>.</span>
+    </a>
+    <nav class="nav-liens">
+      <a href="index.html" class="actif">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="boutique.html">Nouveautés</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="recherche-wrap">
+        <button class="icone-recherche" aria-label="Rechercher un parfum">
+          <img src="https://api.iconify.design/mdi:magnify.svg?color=%2317140F" alt="">
+        </button>
+        <div class="recherche-panneau">
+          <div class="recherche-champ">
+            <img src="https://api.iconify.design/mdi:magnify.svg?color=%238B8680" alt="">
+            <input type="text" class="recherche-input" placeholder="Que voulez-vous commander ?" autocomplete="off">
+          </div>
+          <div class="recherche-resultats"></div>
+        </div>
+      </div>
+      <a href="boutique.html" class="icone-panier" aria-label="Panier">
+        <img src="https://api.iconify.design/mdi:shopping-outline.svg?color=%2317140F" alt="">
+        <span class="compteur-panier">0</span>
+      </a>
+      <button class="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Accueil</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="boutique.html">Nouveautés</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<!-- ================= HERO (façon splash app) ================= -->
+<section class="hero">
+  <!-- Remplace cette image par ta propre photo pour changer l'arrière-plan du hero -->
+  <img class="page-entete-fond" src="../pages/IMAGES/annoce.jpg" alt="">
+  <div class="hero-texte">
+    <div class="eyebrow hero-eyebrow">Maison de Parfums — Dakar</div>
+    <h1 class="hero-titre">LUMA</h1>
+    <p class="hero-tagline">Parfums • Beauté • Lifestyle</p>
+    <p class="hero-desc">Une sélection exclusive de fragrances de prestige — Lattafa, Collection Prestige, Franck Olivier — pensée pour l'élégance africaine contemporaine.</p>
+    <a href="boutique.html" class="btn btn-plein">Découvrir Nos Fragrances</a>
+  </div>
+</section>
+
+<!-- ================= BANDEAU CONFIANCE ================= -->
+<section class="confiance">
+  <div class="container confiance-grille">
+    <div class="confiance-item">
+      <div class="titre">Livraison Rapide</div>
+      <p>À Dakar &amp; dans toutes les régions du Sénégal</p>
+    </div>
+    <div class="confiance-item">
+      <div class="titre">Paiement Flexible</div>
+      <p>Paiement à la livraison, Wave ou Orange Money</p>
+    </div>
+    <div class="confiance-item">
+      <div class="titre">Conseil Personnalisé</div>
+      <p>Un conseiller disponible sur WhatsApp</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MEILLEURES VENTES (carousel) ================= -->
+<section class="produits-section">
+  <div class="container">
+    <div class="produits-entete">
+      <div>
+        <div class="eyebrow">Sélection</div>
+        <h2 class="section-title">Meilleures Ventes</h2>
+        <p class="section-sub">Les parfums préférés de nos clients</p>
+      </div>
+      <a href="boutique.html" class="btn btn-plein btn-petit">Voir tout</a>
+    </div>
+    <div class="carousel-wrap">
+      <button class="carousel-fleche carousel-prev" data-target="carousel-bestsellers" aria-label="Précédent">
+        <img src="https://api.iconify.design/mdi:chevron-left.svg?color=%2317140F" alt="">
+      </button>
+      <div class="carousel-piste" id="carousel-bestsellers"></div>
+      <button class="carousel-fleche carousel-next" data-target="carousel-bestsellers" aria-label="Suivant">
+        <img src="https://api.iconify.design/mdi:chevron-right.svg?color=%2317140F" alt="">
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOUVEAUTÉS (carousel) ================= -->
+<section class="produits-section" style="padding-top:0;">
+  <div class="container">
+    <div class="produits-entete">
+      <div>
+        <div class="eyebrow">Fraîchement Arrivés</div>
+        <h2 class="section-title">Nouveautés</h2>
+        <p class="section-sub">Les derniers flacons reçus en boutique</p>
+      </div>
+      <a href="boutique.html" class="btn btn-plein btn-petit">Voir tout</a>
+    </div>
+    <div class="carousel-wrap">
+      <button class="carousel-fleche carousel-prev" data-target="carousel-nouveautes" aria-label="Précédent">
+        <img src="https://api.iconify.design/mdi:chevron-left.svg?color=%2317140F" alt="">
+      </button>
+      <div class="carousel-piste" id="carousel-nouveautes"></div>
+      <button class="carousel-fleche carousel-next" data-target="carousel-nouveautes" aria-label="Suivant">
+        <img src="https://api.iconify.design/mdi:chevron-right.svg?color=%2317140F" alt="">
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STORYTELLING ================= -->
+<section class="bandeau">
+  <div class="container bandeau-grille">
+    <div class="bandeau-img">
+      <img src="../pages/IMAGES/ingredients.jpg" alt="Ingrédients de parfumerie de luxe">
+    </div>
+    <div class="bandeau-texte">
+      <div class="eyebrow">Notre Maison</div>
+      <h2 class="section-title">L'Art du Sillage</h2>
+      <p>Née à Dakar, LUMA rassemble les plus grandes maisons de parfumerie orientale et occidentale pour offrir une expérience olfactive à la hauteur du prestige africain. Chaque flacon est sélectionné pour sa tenue, sa rareté et son caractère.</p>
+      <a href="contact.html" class="btn">Nous Découvrir</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grille">
+      <div class="footer-col">
+        <div class="footer-logo">LUMA</div>
+        <p style="color:var(--gris); font-size:14px; max-width:280px;">Parfums, beauté &amp; lifestyle — une maison de prestige basée à Dakar, Sénégal.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Boutique</h4>
+        <ul>
+          <li><a href="boutique.html">Tous les parfums</a></li>
+          <li><a href="boutique.html">Homme</a></li>
+          <li><a href="boutique.html">Femme</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Aide</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Livraison</a></li>
+          <li><a href="contact.html">Retours</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Livraison &amp; Paiement</h4>
+        <ul>
+          <li>Livraison rapide à Dakar &amp; Régions</li>
+          <li>Paiement à la Livraison</li>
+          <li>Wave / Orange Money</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 LUMA. Tous droits réservés.</span>
+      <span>Dakar, Sénégal</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/221000000000" target="_blank" class="whatsapp-badge">
+  <span class="whatsapp-icone">✆</span>
+  <span class="whatsapp-texte"><strong>WhatsApp</strong>Discutez avec un conseiller</span>
+</a>
+
+<!-- Barre de navigation basse (mobile, façon app) -->
+<nav class="bottom-nav">
+  <a href="index.html" class="actif">
+    <img src="https://api.iconify.design/mdi:home-outline.svg?color=%2317140F" alt="">
+    Accueil
+  </a>
+  <a href="boutique.html">
+    <img src="https://api.iconify.design/mdi:heart-outline.svg?color=%238B8680" alt="">
+    Favoris
+  </a>
+  <a href="boutique.html">
+    <img src="https://api.iconify.design/mdi:shopping-outline.svg?color=%238B8680" alt="">
+    Panier
+  </a>
+  <a href="contact.html">
+    <img src="https://api.iconify.design/mdi:account-outline.svg?color=%238B8680" alt="">
+    Compte
+  </a>
+</nav>
+
+<div class="toast"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="../pages/products.js"></script>
+<script src="../pages/script.js"></script>
+</body>
+</html>

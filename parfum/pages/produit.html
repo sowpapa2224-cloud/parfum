@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche Produit — LUMA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <img src="https://api.iconify.design/mdi:spray-bottle.svg?color=%2317140F" alt="">
+      LUMA<span>.</span>
+    </a>
+    <nav class="nav-liens">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html" class="actif">Boutique</a>
+      <a href="boutique.html">Nouveautés</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="boutique.html" class="icone-panier" aria-label="Panier">
+        <img src="https://api.iconify.design/mdi:shopping-outline.svg?color=%2317140F" alt="">
+        <span class="compteur-panier">0</span>
+      </a>
+      <button class="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Accueil</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<!-- Barre retour / partage (façon fiche produit de l'app) -->
+<div class="fp-topbar">
+  <div class="container">
+    <a href="boutique.html" class="icone-ronde" aria-label="Retour à la boutique">
+      <img src="https://api.iconify.design/mdi:arrow-left.svg?color=%2317140F" alt="">
+    </a>
+    <button class="icone-ronde" aria-label="Partager" onclick="if(navigator.share){navigator.share({title:document.title,url:location.href})}">
+      <img src="https://api.iconify.design/mdi:share-variant-outline.svg?color=%2317140F" alt="">
+    </button>
+  </div>
+</div>
+
+<div class="container fil-ariane">
+  <a href="index.html">Accueil</a> / <a href="boutique.html">Boutique</a> / <span id="fp-fil-nom">Produit</span>
+</div>
+
+<section class="container produit-detail" id="fiche-produit">
+
+  <!-- Visuel + effet spray -->
+  <div class="produit-visuel-principal spray-zone" data-spray=".produit-visuel-principal">
+    <img id="fp-image" src="" alt="">
+    <button class="btn-spray" data-spray=".produit-visuel-principal">✦ Voir le sillage se diffuser</button>
+  </div>
+
+  <!-- Informations -->
+  <div class="produit-infos">
+    <div class="produit-marque" id="fp-marque"></div>
+    <h1 class="produit-nom" id="fp-nom"></h1>
+
+    <div class="produit-note-ligne">
+      <span id="fp-etoiles"></span>
+      <span class="chiffre" id="fp-note-chiffre"></span>
+      <span class="avis" id="fp-avis"></span>
+    </div>
+
+    <div class="produit-prix" id="fp-prix"></div>
+    <p class="produit-desc" id="fp-desc"></p>
+
+    <div class="produit-meta">
+      <div class="meta-item">
+        <div class="label">Contenance</div>
+        <div class="valeur" id="fp-contenance"></div>
+      </div>
+      <div class="meta-item">
+        <div class="label">Famille Olfactive</div>
+        <div class="valeur" id="fp-famille"></div>
+      </div>
+    </div>
+
+    <div class="produit-tailles">
+      <div class="label">Tailles disponibles</div>
+      <div class="tailles-groupe" id="fp-tailles"></div>
+    </div>
+
+    <div class="produit-actions">
+      <div class="selecteur-qte">
+        <button class="qte-moins" type="button" aria-label="Diminuer la quantité">−</button>
+        <input type="number" min="1" value="1" aria-label="Quantité">
+        <button class="qte-plus" type="button" aria-label="Augmenter la quantité">+</button>
+      </div>
+      <button class="btn-favori-fiche" aria-label="Ajouter aux favoris">
+        <img src="https://api.iconify.design/mdi:heart-outline.svg?color=%2317140F" alt="">
+      </button>
+      <button class="btn btn-plein btn-ajout-fiche">Ajouter au panier</button>
+    </div>
+
+    <!-- Accordéon -->
+    <div class="accordeon">
+      <div class="accordeon-item ouvert">
+        <button class="accordeon-titre">Pyramide Olfactive <span class="plus">+</span></button>
+        <div class="accordeon-contenu" style="max-height:200px;">
+          <p><strong style="color:var(--rose-vif)">Tête :</strong> <span id="fp-notes-tete"></span></p>
+          <p style="margin-top:8px;"><strong style="color:var(--rose-vif)">Cœur :</strong> <span id="fp-notes-coeur"></span></p>
+          <p style="margin-top:8px;"><strong style="color:var(--rose-vif)">Fond :</strong> <span id="fp-notes-fond"></span></p>
+        </div>
+      </div>
+      <div class="accordeon-item">
+        <button class="accordeon-titre">Livraison &amp; Paiement <span class="plus">+</span></button>
+        <div class="accordeon-contenu">
+          <p>Livraison rapide à Dakar &amp; dans toutes les régions du Sénégal. Paiement à la livraison, Wave ou Orange Money accepté.</p>
+        </div>
+      </div>
+      <div class="accordeon-item">
+        <button class="accordeon-titre">Authenticité <span class="plus">+</span></button>
+        <div class="accordeon-contenu">
+          <p>Produit 100% authentique, importé directement auprès des maisons partenaires. Chaque flacon est vérifié avant expédition.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Produits associés -->
+<section class="produits-section" style="padding-top:0;">
+  <div class="container">
+    <div class="eyebrow">Vous aimerez aussi</div>
+    <h2 class="section-title" style="margin-bottom:40px;">Complétez Votre Sillage</h2>
+    <div class="grille-produits" id="grille-associes"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grille">
+      <div class="footer-col">
+        <div class="footer-logo">LUMA</div>
+        <p style="color:var(--gris); font-size:14px; max-width:280px;">Parfums, beauté &amp; lifestyle — une maison de prestige basée à Dakar, Sénégal.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Boutique</h4>
+        <ul>
+          <li><a href="boutique.html">Tous les parfums</a></li>
+          <li><a href="boutique.html">Homme</a></li>
+          <li><a href="boutique.html">Femme</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Aide</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Livraison</a></li>
+          <li><a href="contact.html">Retours</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Livraison &amp; Paiement</h4>
+        <ul>
+          <li>Livraison rapide à Dakar &amp; Régions</li>
+          <li>Paiement à la Livraison</li>
+          <li>Wave / Orange Money</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 LUMA. Tous droits réservés.</span>
+      <span>Dakar, Sénégal</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/221000000000" target="_blank" class="whatsapp-badge">
+  <span class="whatsapp-icone">✆</span>
+  <span class="whatsapp-texte"><strong>WhatsApp</strong>Discutez avec un conseiller</span>
+</a>
+
+<nav class="bottom-nav">
+  <a href="index.html">
+    <img src="https://api.iconify.design/mdi:home-outline.svg?color=%238B8680" alt="">
+    Accueil
+  </a>
+  <a href="boutique.html" class="actif">
+    <img src="https://api.iconify.design/mdi:heart-outline.svg?color=%2317140F" alt="">
+    Favoris
+  </a>
+  <a href="boutique.html">
+    <img src="https://api.iconify.design/mdi:shopping-outline.svg?color=%238B8680" alt="">
+    Panier
+  </a>
+  <a href="contact.html">
+    <img src="https://api.iconify.design/mdi:account-outline.svg?color=%238B8680" alt="">
+    Compte
+  </a>
+</nav>
+
+<div class="toast"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="../pages/products.js"></script>
+<script src="../pages/script.js"></script>
+</body>
+</html>
